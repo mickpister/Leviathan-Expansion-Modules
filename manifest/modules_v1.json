@@ -18,7 +18,7 @@
       "size_bytes": 3154,
       "package_sha256": "1592c0957615f5ef548b7f4c6ae89ffb56c7a8cb371e01bdcaa4e9bace667524",
       "payload_blake3": "76f8d209b0757e163a299c94ad8ebf3ed222d7f72cb313af132ea656077fce6f",
-      "download_url": "https://github.com/mickpister/Leviathan-Expansion-Modules/releases/download/v1.2.0-modules/module_00_os_deps_linux_x86_64.lqm"
+      "download_url": "https://github.com/mickpister/Leviathan-Expansion-Modules/raw/v1.2.0-modules/packages/module_00_os_deps_linux_x86_64.lqm"
     },
     {
       "filename": "module_00_os_deps_macos_arm64.lqm",
@@ -27,7 +27,7 @@
       "size_bytes": 3182,
       "package_sha256": "fdd80c1e54b1102458a2d3e7e78ccb3ce8d0341a72bdf9a750c0e8d756f7368f",
       "payload_blake3": "3afc7b431b33c9da41d2ba72f909999f70eb1322d2b80fc0d7f3d26b9074832a",
-      "download_url": "https://github.com/mickpister/Leviathan-Expansion-Modules/releases/download/v1.2.0-modules/module_00_os_deps_macos_arm64.lqm"
+      "download_url": "https://github.com/mickpister/Leviathan-Expansion-Modules/raw/v1.2.0-modules/packages/module_00_os_deps_macos_arm64.lqm"
     },
     {
       "filename": "module_00_os_deps_windows_x64.lqm",
@@ -36,7 +36,7 @@
       "size_bytes": 3148,
       "package_sha256": "d2189b9d478342101d731903ce55b621d620a9315618cac5b56c0b4ecf5235fa",
       "payload_blake3": "4a875a1a89f7ac211a8e8e91ac46350f057c5a2baed543c8cd02b285e4bb0bbc",
-      "download_url": "https://github.com/mickpister/Leviathan-Expansion-Modules/releases/download/v1.2.0-modules/module_00_os_deps_windows_x64.lqm"
+      "download_url": "https://github.com/mickpister/Leviathan-Expansion-Modules/raw/v1.2.0-modules/packages/module_00_os_deps_windows_x64.lqm"
     },
     {
       "filename": "module_01_chat_tier1_8gb.lqm",
@@ -45,7 +45,7 @@
       "size_bytes": 15471,
       "package_sha256": "c47941963ae46d05118c877fd200e2ef364435f5670b7f91a593135440e3dea0",
       "payload_blake3": "02b0c51a9e0adb04eb0c23d9ebf04e862c7bba97af80f0b65042ccefb8118647",
-      "download_url": "https://github.com/mickpister/Leviathan-Expansion-Modules/releases/download/v1.2.0-modules/module_01_chat_tier1_8gb.lqm"
+      "download_url": "https://github.com/mickpister/Leviathan-Expansion-Modules/raw/v1.2.0-modules/packages/module_01_chat_tier1_8gb.lqm"
     },
     {
       "filename": "module_01_chat_tier2_16gb.lqm",
@@ -54,7 +54,7 @@
       "size_bytes": 17716,
       "package_sha256": "354bef8214b314c58b2fb2f5aea8b8d9b3c923f1d76e8ddbcfb76b16fdabe691",
       "payload_blake3": "393de5aa870b460bebcca6bcf8cf00464e901c9dfc7e201c360d9748b9ced313",
-      "download_url": "https://github.com/mickpister/Leviathan-Expansion-Modules/releases/download/v1.2.0-modules/module_01_chat_tier2_16gb.lqm"
+      "download_url": "https://github.com/mickpister/Leviathan-Expansion-Modules/raw/v1.2.0-modules/packages/module_01_chat_tier2_16gb.lqm"
     },
     {
       "filename": "module_02_natural_voice.lqm",
@@ -63,7 +63,7 @@
       "size_bytes": 878,
       "package_sha256": "ecbc1085cc8f260084a24ae418f41c5d22c8096336be6bf4e021d65132883910",
       "payload_blake3": "9cedb36bee9e9b68be94f21c796918fdc8b181d728ed274469e949bc60a65fc3",
-      "download_url": "https://github.com/mickpister/Leviathan-Expansion-Modules/releases/download/v1.2.0-modules/module_02_natural_voice.lqm"
+      "download_url": "https://github.com/mickpister/Leviathan-Expansion-Modules/raw/v1.2.0-modules/packages/module_02_natural_voice.lqm"
     },
     {
       "filename": "module_03_deep_knowledge.lqm",
@@ -73,7 +73,7 @@
       "size_bytes": 7491315,
       "package_sha256": "5d3a1ce3c09c1df88e2382fc74a8310b988221dd92bfc4f2ca7122635eaefb38",
       "payload_blake3": "8eddbb6c85878ffda014efab1cbf53fddbe5660abbeb34b283411edbeb38045d",
-      "download_url": "https://github.com/mickpister/Leviathan-Expansion-Modules/releases/download/v1.2.0-modules/module_03_deep_knowledge.lqm"
+      "download_url": "https://github.com/mickpister/Leviathan-Expansion-Modules/raw/v1.2.0-modules/packages/module_03_deep_knowledge.lqm"
     }
   ]
 }
