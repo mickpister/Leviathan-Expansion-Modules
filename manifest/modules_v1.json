@@ -69,10 +69,10 @@
       "filename": "module_03_deep_knowledge.lqm",
       "module_id": "module_03_deep_knowledge",
       "tier_slug": "deep_enwiki_and_crisis_regimes_v1",
-      "qa_records": 6759,
-      "size_bytes": 7491315,
-      "package_sha256": "5d3a1ce3c09c1df88e2382fc74a8310b988221dd92bfc4f2ca7122635eaefb38",
-      "payload_blake3": "8eddbb6c85878ffda014efab1cbf53fddbe5660abbeb34b283411edbeb38045d",
+      "qa_records": 439,
+      "size_bytes": 680080,
+      "package_sha256": "970b823590fe92ce5fc203820be02314111d484e912f1537dc81a67cf4ea7e8c",
+      "payload_blake3": "d4b98f04995e260a4b82e51531d22398a81e9899419da7167999d5fd58701f10",
       "download_url": "https://github.com/mickpister/Leviathan-Expansion-Modules/raw/v1.2.0-modules/packages/module_03_deep_knowledge.lqm"
     }
   ]
